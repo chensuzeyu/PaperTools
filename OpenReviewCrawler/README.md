@@ -50,15 +50,19 @@ python crawl.py
 
 学习脚本 `show_raw_data.py` 展示了 API 返回的原始数据结构，可用于学习参考。
 
+不同年份/会议在 OpenReview 上的 API 结构可能略有差异，若需爬其他会议或年份，建议按 **[CRAWL_DEBUG_GUIDE.md](./CRAWL_DEBUG_GUIDE.md)** 做「分步调试、每步展示中间结果、由人指导」的定制，避免一次性改错难以排查。
+
 ## 文件结构
 
 ```
 OpenReviewCrawler/
-├── crawl.py           # 主爬取脚本
-├── show_raw_data.py   # 学习用：展示 API 数据结构
-├── requirements.txt   # 依赖
+├── crawl.py              # 主爬取脚本
+├── show_raw_data.py      # 学习用：展示 API 数据结构
+├── CRAWL_DEBUG_GUIDE.md  # 不同年份/会议定制与分步调试指南（详细）
+├── CRAWLER_LOGIC.md      # 爬虫逻辑与流程图
+├── requirements.txt
 ├── README.md
-└── output/            # 输出目录
+└── output/               # 输出目录
     ├── neurips2025_papers.json
     └── neurips2025_papers.csv
 ```
