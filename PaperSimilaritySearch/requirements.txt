@@ -1,0 +1,18 @@
+# 论文相似度搜索系统依赖
+
+# Embedding 模型
+sentence-transformers>=2.2.0
+
+# 深度学习框架
+torch>=2.0.0
+
+# 科学计算
+numpy>=1.21.0
+
+# Hugging Face Transformers (sentence-transformers 依赖)
+transformers>=4.30.0
+
+# PEFT (用于部分模型)
+peft>=0.10.0
+accelerate>=0.21.0
+
